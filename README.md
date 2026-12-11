@@ -113,7 +113,7 @@ python3 build_ta73.py latVUC_vpl.txt
 * A una LLM (Gemini): por el desarrollo del compilador determinista en Python y la asistencia en la redacción de este readme.
 * A Termux: por convertir un teléfono de bolsillo en acelerador de verificación criptográfica.
 * A Scio de San Miguel y a la viuda de Ybarra, pues gracias a ellos tengo una colección magnífica de biblias del siglo XVIII en mi estantería. Y a Todocolección, donde las conseguí en subasta.
-* A mí profesor de Química en la UPV. su asignatura fue la única que aprobé aquel año de partidas de mus en la cafetería. Me aprendí la tabla periódica en el autobús con un relato mnemotécnico, pero de ahí no pasé; de ahí pasé a la FP de Química Ambiental, eso sí. Se me dio mejor, no había cafetería.
+* A mí profesor de Química en la UPV (Licenciatura en Física). su asignatura fue la única que aprobé aquel año de partidas de mus en la cafetería. Me aprendí la tabla periódica en el autobús con un relato mnemotécnico, pero de ahí no pasé; de ahí pasé a la FP de Química Ambiental, eso sí. Se me dio mejor, no había cafetería.
 
 ## Licencias
 
@@ -124,6 +124,6 @@ python3 build_ta73.py latVUC_vpl.txt
 
 ## Haiku: Ta Biblia
 
-> Luz agua y barro,
-> setenta y tres canónicos,
-> higo maduro.
+>  Luz agua y barro,
+>  setenta y tres canónicos,
+>  higo maduro.
