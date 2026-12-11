@@ -124,6 +124,6 @@ python3 build_ta73.py latVUC_vpl.txt
 
 ## Haiku: Ta Biblia
 
->  Luz agua y barro,
->  setenta y tres canónicos,
->  higo maduro.
+> Luz agua y barro,
+> setenta y tres canónicos;
+> higo maduro.
