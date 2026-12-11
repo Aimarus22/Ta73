@@ -13,8 +13,6 @@ Compresión criptográfica unidireccional de los **73 libros** de la *Biblia Vul
 > *Tántalo tiene el agua a la altura del mentón y el fruto al alcance de la mano, pero jamás puede beber ni comer.  
 > Aquí yace toda la Vulgata Clementina —4,38 MB de latín— sellada en 2.368 bytes irreversibles: verificable al bit, imposible de leer de vuelta.*
 
-![Diagrama orbital y distribución de versículos de Ta73](ta73_diagram.png)
-
 ---
 
 ## Por qué el átomo de Tántalo ($^{181}\text{Ta}$, $Z = 73$)
