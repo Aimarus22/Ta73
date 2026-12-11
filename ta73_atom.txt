@@ -1,0 +1,193 @@
+========================================================================================================
+  Ta73 :: BIBLIA SACRA VULGATA (CLEMENTINA 1598) IN ATOMO TANTALI (181-Ta, Z = 73)
+  73 libros -> 73 electrones (Pauli + Hund) -> 2.336 bytes irreversibles + 32 bytes nucleo Merkle
+========================================================================================================
+  Isotopo estable    : 181-Ta (73 protones, 108 neutrones, 73 electrones, T_fusion = 3017 C)
+  Estado fundamental : [Xe] 4f^14 5d^3 6s^2  |  Termino espectroscopico: 4F_{3/2} (S = 3/2)
+  Principio de Pauli : 73 cuaternas cuanticas (n, l, m_l, m_s) estrictamente unicas
+  Fuente VPL (PD)    : eBible.org latVUC_vpl.txt (Biblia Vulgata Clementina 1598, Dominio Publico)
+  SHA-256 fuente VPL : 41de172765e2209386d273d352695df54dc2ac85a8ce522fd807f52f6e3fc398
+  Corpus medido      : 73 libros | 1,334 capitulos | 35,809 versiculos | 612,456 palabras | 4,378,121 B
+  Ratio compresion   : 4,378,121 B -> 2.368 B (factor 1,848.9:1, unidireccional / Tantalus)
+  NUCLEO MERKLE (Ta) : cd8a2422c41621dd9888fed86572d9a12d44d4c641f5cd02553dddf5786ceb00
+========================================================================================================
+
+  MAPA DE CAPAS (ORDEN FISICO REAL DE ENERGIA DE ENLACE EN TANTALO NEUTRO):
+    [AT : 46 e-]  K+L+M (1s..3d)    = 28 e-  <->  Pentateuco(5) + Historicos(16) + Sapienciales(7)
+                  4s^2 4p^6 4d^10   = 18 e-  <->  Profetas mayores y menores (18)
+    ----------------------------------------------------------------------------------------------
+    [NT : 27 e-]  5s^2 5p^6         =  8 e-  <->  Epistolas Catolicas(7) + Apocalipsis(1)
+                  4f^14 (lantanida) = 14 e-  <->  Corpus Paulino + Hebreos (14)
+                  6s^2 5d^3 (val.)  =  5 e-  <->  Evangelios(4) + Hechos(1) [5d^3: ↑ ↑ ↑ Hund]
+
+--------------------------------------------------------------------------------------------------------
+ Z Sub (n,l,ml,ms)    Cod AT/NT Libro (ES)              Cap Vers  Palab  SHA-256 del libro (Vulgata)
+--------------------------------------------------------------------------------------------------------
+ 1 1s  (1,0,+0,+1/2)  GEN AT    Génesis                  50 1530  25456  ea208b7aae692dc74ef94c50bd7d1064dd63b05de5ef46d2acc22b63e2f84afc
+ 2 1s  (1,0,+0,-1/2)  EXO AT    Éxodo                    40 1211  20208  4b7ed92e4ffca53b13356fddf60e660d969f4e905f98cc5832ef5d75469324b8
+--------------------------------------------------------------------------------------------------------
+ 3 2s  (2,0,+0,+1/2)  LEV AT    Levítico                 27  858  13809  6ead55c9513373a1c0579c662705be491bb57d982352c46a62ca68f205fc79c1
+ 4 2s  (2,0,+0,-1/2)  NUM AT    Números                  36 1288  19414  9f58522c40724ecc22ebc643a1c39427703c23a27e6f79aba262e20f31e39d1c
+--------------------------------------------------------------------------------------------------------
+ 5 2p  (2,1,-1,+1/2)  DEU AT    Deuteronomio             34  959  18560  438b348c298ef5b162477b967671085ef9a2ad7b5f9b9b2354f0aab5a2ec632d
+ 6 2p  (2,1,+0,+1/2)  JOS AT    Josué                    24  658  12253  da5f909cbcfd00e9759dbbd84fc60c37ed37f62526ec180be84a6a5c0fac7406
+ 7 2p  (2,1,+1,+1/2)  JDG AT    Jueces                   21  618  12696  a1510705393e334468f94176d746ee65459cd15cbb8d06ad3cf2bae99176dfca
+ 8 2p  (2,1,-1,-1/2)  RUT AT    Rut                       4   85   1792  2b3d17eaf1d6fa37d8a4c7c89f8ce657ac903f14e8f249639d25df19f9dd77f6
+ 9 2p  (2,1,+0,-1/2)  1SA AT    1 Samuel                 31  811  18394  2ad0fa134009c708003051e15f10ca7de2e50b663aa96ae9357bf2a1c005f56c
+10 2p  (2,1,+1,-1/2)  2SA AT    2 Samuel                 24  695  14723  15eae2cfc19ae322807ea4b24f718665f221eeda242dea0ca99039b12a66fdec
+--------------------------------------------------------------------------------------------------------
+11 3s  (3,0,+0,+1/2)  1KI AT    1 Reyes                  22  817  17317  4818e2fcbb4fc783dbcb65f425b9294e3cbf01d826f3fc976b38d142600ac3be
+12 3s  (3,0,+0,-1/2)  2KI AT    2 Reyes                  25  719  16068  b3ccce4dca8502daa733a78f60b438842a92d3b1d7cecff0eb7d90440303a62c
+--------------------------------------------------------------------------------------------------------
+13 3p  (3,1,-1,+1/2)  1CH AT    1 Crónicas               29  940  14401  856ec1ca3f194a01f85abf1c45905cead4947900df95dad1872c98ccc8479a73
+14 3p  (3,1,+0,+1/2)  2CH AT    2 Crónicas               36  822  18019  eeb130bf1edee2fef62651647c0dda736001800e2574b8fa4bddd83f2b9c2640
+15 3p  (3,1,+1,+1/2)  EZR AT    Esdras                   10  280   5134  0ee6cbf842f98266345f8f84ad69c7b54293a8d6bec2d3b8a164367f29996f80
+16 3p  (3,1,-1,-1/2)  NEH AT    Nehemías                 13  404   7379  f6512211e33089620cc44e4b10f5c3fbe828481d515eda25cd1982e8bf08e479
+17 3p  (3,1,+0,-1/2)  TOB AT    Tobías                   14  298   5043  7cf2c36382b2bdd617a17c7ca8a4f3bb539bf11fcb0bcff776dfbfff989313c9
+18 3p  (3,1,+1,-1/2)  JDT AT    Judit                    16  346   6643  bf5bcd44c244be8dfc2bb8ce4bbf6518c476567c7d063c6cfede74ae47737c6d
+--------------------------------------------------------------------------------------------------------
+19 3d  (3,2,-2,+1/2)  EST AT    Ester                    16  275   5978  0e940df0db6ccaedd033f610a078df1f3de4e39221564e848f83e1716faae08c
+20 3d  (3,2,-1,+1/2)  1MA AT    1 Macabeos               16  929  16618  85c2a234fe162851d948809091a301057670009a3cd7e562ed1a30c62c59d86c
+21 3d  (3,2,+0,+1/2)  2MA AT    2 Macabeos               15  558  10498  e86fe6a64cf46dab7cf22c5a60562671c1355476c34906e0f8400e91e91471d1
+22 3d  (3,2,+1,+1/2)  JOB AT    Job                      42 1070  12570  997bb6d47fc1fe4d2214ebeb09529560010fd620960c6ba2ea6d2d70cf0a1cf3
+23 3d  (3,2,+2,+1/2)  PSA AT    Salmos                  150 2527  30360  88d2253cbed324bff23b5b9674deb4d3eae9e12bc1ae627b02dbc066aa6af6b0
+24 3d  (3,2,-2,-1/2)  PRO AT    Proverbios               31  915  10200  dd992a744c8580addaf77ef6d6d4dec341b38962eaf5f32698fc27cfae4e0793
+25 3d  (3,2,-1,-1/2)  ECC AT    Eclesiastés              12  222   3823  a0f4e177abd3f896aa098851feefe302f62f742addd365fa7b53d455ebe234da
+26 3d  (3,2,+0,-1/2)  SOL AT    Cantar de los Cantares    8  116   1853  33a9aeeac2818dea70b2dd2c9638042d5cceb2920a7b0856f05bb09210ced022
+27 3d  (3,2,+1,-1/2)  WIS AT    Sabiduría                19  439   7288  dfaa9f3415e6ebe0a54fdf044a8812512b1e7a881965d9314001b7c7fe0d3567
+28 3d  (3,2,+2,-1/2)  SIR AT    Eclesiástico (Sirácida)  51 1592  20773  3ab79e90b3c31183e9afb069a942d1cffe2bef39f47b13e180ef8593200b2b29
+--------------------------------------------------------------------------------------------------------
+29 4s  (4,0,+0,+1/2)  ISA AT    Isaías                   66 1292  24691  e00a855ce022fe86701f5447942663f32ddb97b2dc06616b94ed5f1b680723a7
+30 4s  (4,0,+0,-1/2)  JER AT    Jeremías                 52 1363  29621  c17a7f679f1f40879dedfa707920fdb2649775d7a4db1dbfaddd16f8788f249a
+--------------------------------------------------------------------------------------------------------
+31 4p  (4,1,-1,+1/2)  LAM AT    Lamentaciones             5  154   2440  71fc594ef8477f0df040c711aad6b276630e9204edbd7c7ae276c437d1c14164
+32 4p  (4,1,+0,+1/2)  BAR AT    Baruc                     6  213   3621  82e54dca49205277cf24e1789c55f267755597a0bf9cc741dfaab6d078f6345a
+33 4p  (4,1,+1,+1/2)  EZE AT    Ezequiel                 48 1272  26923  9b4a4c7abbeb89b9722f61a654c0e855a7f9855902e72abc712b5a998f7db99f
+34 4p  (4,1,-1,-1/2)  DAN AT    Daniel                   14  531  10817  29fb6f70dd1c0fe9c959d6d99c4e6ec7227463f7bf2cd03901d7897a19aa851c
+35 4p  (4,1,+0,-1/2)  HOS AT    Oseas                    14  198   3518  c1cef91f69485c607a50f13c16e892f1b35a73eb70b655f4fbd02c5250e7559e
+36 4p  (4,1,+1,-1/2)  JOE AT    Joel                      3   73   1359  96a927f7e922c53ddc7da520562acc13d446c160454d14afdeaef57a070cebe2
+--------------------------------------------------------------------------------------------------------
+37 4d  (4,2,-2,+1/2)  AMO AT    Amós                      9  147   2804  9a44da11c02dea28ab6185cab749b53dc50eceac7b3e13dc5f3eed462897d59b
+38 4d  (4,2,-1,+1/2)  OBA AT    Abdías                    1   21    428  687d32765c2cb7d1e5479cf4b2db6ac3eaf09e0c26c82c2c74b1ccf6c233ee29
+39 4d  (4,2,+0,+1/2)  JON AT    Jonás                     4   48    967  7169e4fbafe583e7edadd1c62deacdd4e29721c2535e0cc9896b23b94df6cbc7
+40 4d  (4,2,+1,+1/2)  MIC AT    Miqueas                   7  104   2079  815571c440c6b5cb376ffc2526746481b087a0ddc16eb173a35bd6dfcf6d5814
+41 4d  (4,2,+2,+1/2)  NAH AT    Nahúm                     3   47    855  3c937d4311c26e3553f670dcb440df46a656bfbd04224b0968d49b14714cbd02
+42 4d  (4,2,-2,-1/2)  HAB AT    Habacuc                   3   56   1008  b803c6a8a65c1fda8d7eb95e9a01e0a754edaa1a832664a92f44c4981266099a
+43 4d  (4,2,-1,-1/2)  ZEP AT    Sofonías                  3   53   1068  5f24e6055d319630e5906f060ba469761dce12525191174bd4109ff21950d8bc
+44 4d  (4,2,+0,-1/2)  HAG AT    Ageo                      2   38    797  a5a89087a0bd0ff85bb2a97a1f5f5e7c1db5c3fbcc76051ccfd10f0102f684d2
+45 4d  (4,2,+1,-1/2)  ZEC AT    Zacarías                 14  211   4381  440d31930d1416facda9d5d7101c6d336205e04ece5082f1fc3739522e5aa5f9
+46 4d  (4,2,+2,-1/2)  MAL AT    Malaquías                 4   55   1220  651f6616f38e24fbe98afed2e07e18bb467115c4115f2a28c2331e5775a6c5f0
+========================================================================================================
+  FRONTERA ELECTRONICA 4d^10 (46 e-, >200 eV)  --->  5s^2 (47..73, <80 eV)  ::  AT -> NT
+========================================================================================================
+47 5s  (5,0,+0,+1/2)  JAM NT    Santiago                  5  108   1651  0665808bbf31724fa985aba23dd13d047a2243eaad1fa053452c933b1d357908
+48 5s  (5,0,+0,-1/2)  1PE NT    1 Pedro                   5  105   1661  7f9857f27e09b8a7c574cda7572b90d4d61b90a2c6662e5fa034f96becf866fe
+--------------------------------------------------------------------------------------------------------
+49 5p  (5,1,-1,+1/2)  2PE NT    2 Pedro                   3   61   1053  0759319a35b4ba5ff3f89f4b512e9fd924473cf51138b17d97739bc9711d3e60
+50 5p  (5,1,+0,+1/2)  1JO NT    1 Juan                    5  105   1886  ccad764e85ada94256db85f230159f788491d5d5ce00aba1823ba9d736f3aae1
+51 5p  (5,1,+1,+1/2)  2JO NT    2 Juan                    1   13    218  cd797478d4ddd1f5404e41b4b3c31e3ca765e438ebd165075278cbb012c702f4
+52 5p  (5,1,-1,-1/2)  3JO NT    3 Juan                    1   14    211  243d363e204480dda09dab672e014c755983e9b39e531c42b9f894240fdb6318
+53 5p  (5,1,+0,-1/2)  JUD NT    Judas                     1   25    443  3529b41f74684e44168536ca92ca14ebe4db9fa850c06ed3a401ac332b0da235
+54 5p  (5,1,+1,-1/2)  REV NT    Apocalipsis              22  405   8483  740a6105ab02398fc6306aa7c38e9ca7a1f2cb5405df3cf09693379602d79062
+--------------------------------------------------------------------------------------------------------
+55 4f  (4,3,-3,+1/2)  ROM NT    Romanos                  16  433   6609  e93c3a267dbeb2c18cec893cb58610897afbf85aa8c027c96e143330f55fcd0b
+56 4f  (4,3,-2,+1/2)  1CO NT    1 Corintios              16  437   6445  c6556b7cfd25caba1bbb4c50e38e2a67ad29298e9bd12f73f2639325ab99199d
+57 4f  (4,3,-1,+1/2)  2CO NT    2 Corintios              13  255   4299  c3d46af2fa71a6d3685d36ddbe086bf068397d2fefe12a582961bdbe37485cb7
+58 4f  (4,3,+0,+1/2)  GAL NT    Gálatas                   6  149   2130  bdd805c0acaedd62ae44b7a9a5771788f98b164b023c7a1134d7c1874fb335d9
+59 4f  (4,3,+1,+1/2)  EPH NT    Efesios                   6  155   2150  35a34c5ebf566202ec797f915a18ba76ae9ba6796118798ed3da2567c124113c
+60 4f  (4,3,+2,+1/2)  PHI NT    Filipenses                4  104   1558  73a64b3af626d4b1e54e675ee3acc39ccaee3a8a5c61f13c6db0077eed0d7713
+61 4f  (4,3,+3,+1/2)  COL NT    Colosenses                4   95   1464  2b8f26686a038ba39e97a9228760e08ff43948795204fe39b8461aa144469966
+62 4f  (4,3,-3,-1/2)  1TH NT    1 Tesalonicenses          5   89   1404  634be04e68bccff8aabab44e82b9ddb4749bfba41644f9a7c1e87b37ec8392e3
+63 4f  (4,3,-2,-1/2)  2TH NT    2 Tesalonicenses          3   47    751  ca3b973a0a654f07eee9baf0f51b2f22922d69da11bcbbedf322ae69a85665e6
+64 4f  (4,3,-1,-1/2)  1TI NT    1 Timoteo                 6  113   1591  1e78846ff20ac9a8dab512c15e54948a497dca02363b11aad5ce2b380e38e0dd
+65 4f  (4,3,+0,-1/2)  2TI NT    2 Timoteo                 4   83   1170  9adfe3d6ee294ebf338d3079ceb99efcdfcbe34f27c666f8fe81ea7ac3f68a57
+66 4f  (4,3,+1,-1/2)  TIT NT    Tito                      3   46    663  4d6461ed6d5d05191951263384c876f144f801c46c676bf1b2b891d8c75f1dde
+67 4f  (4,3,+2,-1/2)  PHM NT    Filemón                   1   25    322  ebbf87f0348807962d381be585abe30b74b3d611a558b2ca148ff45a5eac7823
+68 4f  (4,3,+3,-1/2)  HEB NT    Hebreos                  13  303   4598  8921e506f7a02bbdf8af5c3d04873633f718a754833709a1f2b584280ba9f012
+--------------------------------------------------------------------------------------------------------
+69 6s  (6,0,+0,+1/2)  MAT NT    Mateo                    28 1070  16554  402a40d8ff095ed7c0cfbd489079e5421275282db7c7018e0f2088586068cc90
+70 6s  (6,0,+0,-1/2)  MAR NT    Marcos                   16  677  10314  84b961f96be895a17b6160c0c41ca487c50dbbd5ccb4b0f915c210496aaf9927
+--------------------------------------------------------------------------------------------------------
+71 5d  (5,2,-2,+1/2)  LUK NT    Lucas                    24 1151  18090  401145c93b1d6dbea2466e48803d8517a0a87ea7c440561c684347e5a1b4bd78
+72 5d  (5,2,-1,+1/2)  JOH NT    Juan                     21  879  14092  ce515c08ae47a971672aa62dec79068987be99eda8eae74bbc1cd7b3193b6150
+73 5d  (5,2,+0,+1/2)  ACT NT    Hechos de los Apóstoles  28 1004  16779  d94e145f75dc366d6d0e66b07aaaf49c1256b4f758ffeee55766b9dc891653a1
+--------------------------------------------------------------------------------------------------------
+
+  SELLOS CUANTICO-CRIPTOGRAFICOS DE LOS 73 ELECTRONES (SHA-256 = hojas del Arbol de Merkle):
+--------------------------------------------------------------------------------------------------------
+  e-01 [1s +1/2] GEN (1530 v.) :: ad599e843e3d50cdfaf0a708b6f19e2cb557d28a2b9f50de76206ab138aad990
+  e-02 [1s -1/2] EXO (1211 v.) :: 08a3b4c7faad055e8c551537e9b24002c011f87dcd505189528d8a4a78337a0b
+  e-03 [2s +1/2] LEV ( 858 v.) :: 50d98f7daf5bcf595248a8b7cd0189eecee0f2f7f4c189844be8bebb73e536fa
+  e-04 [2s -1/2] NUM (1288 v.) :: 181058725fecc6b4f4f85ea172fa577b54631ac6be24d550292623c1f5cd7d06
+  e-05 [2p +1/2] DEU ( 959 v.) :: d5da0bc8bdcf4ef24f1fe21d8180a2e6ae4ae3378d092c82243c2a1ef0090833
+  e-06 [2p +1/2] JOS ( 658 v.) :: 267d17fc8201f78da01f46dd7e586058cddaa58eccab72b69884d12bfb0f8314
+  e-07 [2p +1/2] JDG ( 618 v.) :: b50a555d9beaf2f5a72abb3b6e701472a4c1099a8a5309f56c795382cef0ef2b
+  e-08 [2p -1/2] RUT (  85 v.) :: 25ab74e4a87fa5f90bf319088f7c7f5f1438b79fe263cfd755379a40cd4516f7
+  e-09 [2p -1/2] 1SA ( 811 v.) :: 9a5bba83d997aede0dc2dabc377f9fc15ac867003491a51eb4021c466cde4ad4
+  e-10 [2p -1/2] 2SA ( 695 v.) :: 6223dea3b9b60c687ca0e38d39bfa68e9bd3dc226b54d9d6886adfc3629e1f5e
+  e-11 [3s +1/2] 1KI ( 817 v.) :: 19a6923bd090836b88373e4d5935bb933a08512602a9b298e718913fea32d937
+  e-12 [3s -1/2] 2KI ( 719 v.) :: 7f69e3a3eb88094a566fa47c97e6f5aef8cb05cd2750ba4eb9489828fd4ee9b9
+  e-13 [3p +1/2] 1CH ( 940 v.) :: 21a560bbd7d7ace569a1d306817395656e11229e65158cb36d01ed7826d18864
+  e-14 [3p +1/2] 2CH ( 822 v.) :: 6b9ddab674c6bb0543f5ded172b5cca407eb7dfae2131c7c2fc37cd63144c254
+  e-15 [3p +1/2] EZR ( 280 v.) :: d8215d2237be01980aa381d5418f5b8f133556b1db046c4b161e6abe9720a05d
+  e-16 [3p -1/2] NEH ( 404 v.) :: 1c2cc5bbf28834324ee5c41709a3ebe9e2fee1a6c06ec87f45077e1aafafb9bf
+  e-17 [3p -1/2] TOB ( 298 v.) :: d31002855dbc29d3274c7209f5796870b2e4cfb1033bffa35376a64000dafda4
+  e-18 [3p -1/2] JDT ( 346 v.) :: 95126c0e2d2bd4b3056b8307de176453548b9655761c548efbc8b319547e50a2
+  e-19 [3d +1/2] EST ( 275 v.) :: 3c8298c63f950a48be2869b57230906286e97104ae9fae7b9762a8cceaae2b8f
+  e-20 [3d +1/2] 1MA ( 929 v.) :: 8eaac5de8cf66688b6be3b9554454bf38f4470c66c2040488de9b8ce47d42ca3
+  e-21 [3d +1/2] 2MA ( 558 v.) :: 1eb16873768b3e3393b026499e81d7eeb7706729aae5fc42396fe0ce990608dd
+  e-22 [3d +1/2] JOB (1070 v.) :: 6fe8517e94db2d61caf440023c24b5e6c8d108886bcc8b7f49d26b28d2432296
+  e-23 [3d +1/2] PSA (2527 v.) :: c5117cb2ff56ab66186e6f90efc8218cd0e817b8cb66885866d565bfca884696
+  e-24 [3d -1/2] PRO ( 915 v.) :: e5b3e557b64810128a2ffb55691287db154dd68b6d702e9448ff7f775bcaa538
+  e-25 [3d -1/2] ECC ( 222 v.) :: f54ce13a0be9e145ddf073cb5818b55062250ad26aba6f9f3fee2783984a88ed
+  e-26 [3d -1/2] SOL ( 116 v.) :: 54f185da43395be3a02eb67790084a48ba476e024d7f5230abffd2996b71ad3e
+  e-27 [3d -1/2] WIS ( 439 v.) :: f48ca19db9d09e5d2d1c7df4f60a027791d67418c5fb28f3af968aab8d22906f
+  e-28 [3d -1/2] SIR (1592 v.) :: 853bcccfd3d9c9396e4a669fb516fb26be375880b28ad3e7f0a7a1c3b3cc90ae
+  e-29 [4s +1/2] ISA (1292 v.) :: 32de1625010e62ed657a173791c3daf91a4d8952fdc090d5948abc0f4a5f94f9
+  e-30 [4s -1/2] JER (1363 v.) :: bd467584ac325bfe83112b4ce653f5f26eab211a045d230cc037f08601f6087b
+  e-31 [4p +1/2] LAM ( 154 v.) :: d867dcc50808b05383ca0357f97ee99336c9c7f7acdb3591d055abed32318274
+  e-32 [4p +1/2] BAR ( 213 v.) :: 9c1f82223c24f6c6ca9d74b3d446bffe0b8f4e14d1a920160bfebf6290c241c7
+  e-33 [4p +1/2] EZE (1272 v.) :: b7bebdb32ebaa2ca23b87b495694cc097407395e387041597513ee3757ac6a30
+  e-34 [4p -1/2] DAN ( 531 v.) :: b3f87347ab2092df8c6936c9d618e7a4f6820237804af1fd3183ae3750a02bc8
+  e-35 [4p -1/2] HOS ( 198 v.) :: 1a9319e6ed5da1bc9fc389ad6b6e76e084072e3263344cc5fbd76ea9fa2ed865
+  e-36 [4p -1/2] JOE (  73 v.) :: 9b7533e4c15922c48d668545fadce51e36e1e684e31bdaae455ccf4b9f01c2f0
+  e-37 [4d +1/2] AMO ( 147 v.) :: 22459781462d14f723b71ac5bab605a9ee98db552929e7b538662fbb5f12f28b
+  e-38 [4d +1/2] OBA (  21 v.) :: e800eb86c380d0671b8a543e8537097b896ff83680c6095b8bcc16466bfc1530
+  e-39 [4d +1/2] JON (  48 v.) :: 9d5c9107f2c4816fd21467a48100d04c72b97eb8b1904907d3f91f63d98f7a2e
+  e-40 [4d +1/2] MIC ( 104 v.) :: eff33218bd7e6410c77ab384362912fd74cef2a1e68d33a34ecbbaa9d51fd56d
+  e-41 [4d +1/2] NAH (  47 v.) :: 532861e9b65f6ca380c43cde6364af50a0afb307da19b9af6c0b87ea026bc778
+  e-42 [4d -1/2] HAB (  56 v.) :: b4692bb69f7eb6edca8fb2ca2d4b645493d42e5f245484dfc7d4c60a5ed7dc02
+  e-43 [4d -1/2] ZEP (  53 v.) :: 83f6a90eda9b083dc6f0f30a32e75cc8ad37c193ab2f481e917bcf19a42f2e3d
+  e-44 [4d -1/2] HAG (  38 v.) :: 5e0578bbbe857fe6d0d09b5a1d70dd5a4223bca3f4289690532efa237c016313
+  e-45 [4d -1/2] ZEC ( 211 v.) :: fe19890ef6526f9e1e475fa1077c2b2ee23d5c8a532a348569fd0cbb8fd7a143
+  e-46 [4d -1/2] MAL (  55 v.) :: 41b17ae12443ccc283f50f9d7c44470064133b6c115da2181db782a5761ecbc3
+  e-47 [5s +1/2] JAM ( 108 v.) :: a226ea7ee18d6c54adaa0777c6edda72baf50b0ae97a116345ae67fb4bc9981d
+  e-48 [5s -1/2] 1PE ( 105 v.) :: 469d28d2106d86f4d5ef2274b10ebe6d1bea93519f9dd41b098d527c682429a8
+  e-49 [5p +1/2] 2PE (  61 v.) :: 7dad9a19e837e71a24505b89869dad0350ad2b4cf995f0d30359022ce08e419e
+  e-50 [5p +1/2] 1JO ( 105 v.) :: ba32912adc1a6635de0d8d9f0888b7998394eb6e4f580af60918879bbed2c333
+  e-51 [5p +1/2] 2JO (  13 v.) :: 8879fad4f8cedbe211d6b6de3dce05c121410e6b263fb82e95966557445d1e0b
+  e-52 [5p -1/2] 3JO (  14 v.) :: bca6ea5ec262a06d88da8012f8f9d0e589852a5c939b43b241b3d54235a21c95
+  e-53 [5p -1/2] JUD (  25 v.) :: 15ea49e197aeeeb5268889e5536163f180b7c8ab778c04afdfaaaa787cd644c7
+  e-54 [5p -1/2] REV ( 405 v.) :: 828e8f01675cf6c77243490a7e9534785ea09639e067d972a5346ba3c990c7bb
+  e-55 [4f +1/2] ROM ( 433 v.) :: 5a44498a76a00591cd31ad5d52b6bd47f3886adc35d34f08ed88ce011e950609
+  e-56 [4f +1/2] 1CO ( 437 v.) :: d63894a101c00a4761dd572ac19f35c46a9f2a730a699db578f6283037cfd8f8
+  e-57 [4f +1/2] 2CO ( 255 v.) :: 43268c542bc877f367be7081b1fdd45b2379fed7c22ca9988da9f555aa8e8c20
+  e-58 [4f +1/2] GAL ( 149 v.) :: 272231ffd0a5380c2a5d24664dd034574f94c275a266be878871dc4e819aba9d
+  e-59 [4f +1/2] EPH ( 155 v.) :: 3fc9b03c3e2419c00bec8104251c34439c224b6bc252caacd3835eec2c175eb2
+  e-60 [4f +1/2] PHI ( 104 v.) :: e2a2ab47a871cab7929c393f81187a8ee6e501d743a2d51cfe87e03ab301da96
+  e-61 [4f +1/2] COL (  95 v.) :: 4cf5cfc7f41f5a82d529a9cd20a1d9d1e488dfbfa141d6a08d98b3acc9c92b19
+  e-62 [4f -1/2] 1TH (  89 v.) :: 19ce27470ab7e2ded660c277b1f0674e8c65a017145db0bbccfbd7eab463f1d3
+  e-63 [4f -1/2] 2TH (  47 v.) :: 1b044e5ac549bbbd328a3dc410f51fa242ca35c04ce5d4e6e90678c29803ab35
+  e-64 [4f -1/2] 1TI ( 113 v.) :: 0778da3047e3bb5cc3c8ef6c6bc9f13d710138d620c1f77edc8cea8f587253ce
+  e-65 [4f -1/2] 2TI (  83 v.) :: 1be41e9ddf86ec3c9a77e0b1d483209086aefc42725abfbbad2c86074a77c9d0
+  e-66 [4f -1/2] TIT (  46 v.) :: f75fadcc5f1420ca6800c01ef6d88b62cc648c4d2cf4790aba0361d85eb63067
+  e-67 [4f -1/2] PHM (  25 v.) :: 6f8437b4783e3c5d6b5eaebfbc8e12fff5e335b6ab80c07d38cbd71d371a2f7f
+  e-68 [4f -1/2] HEB ( 303 v.) :: 540167ab41cbcc0f404a7080bfa29758e5766da8c66269cf91505fb33fd7c08e
+  e-69 [6s +1/2] MAT (1070 v.) :: a87a59598250ee087fe6a7f4d0861b0da85c9f1a082d218288a5378b463fffa4
+  e-70 [6s -1/2] MAR ( 677 v.) :: 6dd362a21b23a5ac37b0fb183376ee3ba2797260c046b0bb51d595ad3f888667
+  e-71 [5d +1/2] LUK (1151 v.) :: 5b29e18c036c983c5f4d9e66a8823dbc0405adbff52a403a40d7b0791f8dd602
+  e-72 [5d +1/2] JOH ( 879 v.) :: 06dbe4194362ea644cb75412025d95d19dbe169f982892ec4882903118dec53f
+  e-73 [5d +1/2] ACT (1004 v.) :: ad9606096c57bb4f40e9a4435d49dff5e6f877df89775b73b3e8b6e43e9756a1
+--------------------------------------------------------------------------------------------------------
+  RAIZ DE MERKLE DEL NUCLEO 181-Ta (32 bytes): cd8a2422c41621dd9888fed86572d9a12d44d4c641f5cd02553dddf5786ceb00
+========================================================================================================
