@@ -121,6 +121,6 @@ La totalidad de este repositorio (`build_ta73.py`, `ta73_dataset.csv`, `ta73_ato
 
 ## Haiku: Ta Biblia
 
-> Luz agua y barro,  
+> Luz, agua y barro,  
 > setenta y tres canónicos;  
 > higo maduro.
