@@ -24,6 +24,12 @@ Genera:
 Uso:
   python3 build_ta73.py latVUC_vpl.txt
   python3 build_ta73.py latVUC_vpl.txt --verify
+
+Autor conceptual y haiku: Aimar Rollán-González
+Asistencia en codigo: IA generativa (Gemini) bajo direccion humana (Human in the loop)
+Repo: https://github.com/Aimarus22/Ta73
+Licencia: CC BY-NC-ND 4.0 (ver LICENSE.md)
+Aviso: Obra de arte conceptual ofrecida "tal cual" (as-is), sin garantias tecnicas.
 """
 
 from __future__ import annotations
