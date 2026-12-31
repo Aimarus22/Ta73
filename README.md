@@ -1,5 +1,7 @@
 # Ta73 — Biblia Sacra Vulgata in Atomo Tantali (¹⁸¹Ta, Z = 73)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25846643.svg)](https://doi.org/10.5281/zenodo.25846643)
+
 * **Autor:** Aimar Rollán-González
 * **ORCID:** https://orcid.org/0009-0005-2969-1006
 * **GitHub:** https://github.com/Aimarus22
